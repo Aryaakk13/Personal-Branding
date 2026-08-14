@@ -30,9 +30,8 @@ const TECH_STACK = {
   ],
   "SOFTWARE / DEPLOYMENT": [
     { name: "Software Deployment", level: 80 },
-    { name: "Spigot", level: 75 },
-    { name: "Paper", level: 75 },
-    { name: "Purpur", level: 70 },
+    { name: "SSH", level: 75 },
+    { name: "RDP", level: 75 },
     { name: "Pterodactyl", level: 65 },
     { name: "Linux", level: 60 },
     { name: "Cloudflare", level: 60 },
