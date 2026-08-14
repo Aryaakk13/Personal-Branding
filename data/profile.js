@@ -8,7 +8,7 @@ const PROFILE_DATA = {
   tagline: "Building digital experiences through code, creativity and technology.",
   identity: {
     user: "ARYA DHIMAS",
-    role: "DEVELOPER",
+    role: "FULL-STACK DEVELOPER",
     status: "STUDENT",
     speciality: "PROGRAMMING",
     interests: [
