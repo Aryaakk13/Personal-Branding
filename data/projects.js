@@ -19,7 +19,7 @@ const PROJECTS_DATA = [
     desc: "Website personal branding bertema cyber dengan custom cursor dan animasi interaktif.",
     image: "https://www.image2url.com/r2/default/images/1786690452648-01fe61dc-2e77-4185-bfb1-b3f76b3ed83e.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    github: "",
+    github: "https://github.com/Aryaakk13/Template-Portofolio-Website",
     demo: "",
   },
   {
