@@ -5,7 +5,7 @@
   const el = document.getElementById("typing-text");
   if (!el || typeof PROFILE_DATA === "undefined") return;
 
-  const words = PROFILE_DATA.roles || ["DEVELOPER"];
+  const words = PROFILE_DATA.roles || ["FULL-STACK DEVELOPER"];
 
   let wordIndex = 0;
   let charIndex = 0;
