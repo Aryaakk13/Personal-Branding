@@ -4,7 +4,7 @@
 const PROFILE_DATA = {
   name: "Arya Dhimas",
   handle: "ARYAA.DEV",
-  roles: ["DEVELOPER", "PROGRAMMER", "STUDENT"],
+  roles: ["FULL-STACK DEVELOPER", "PROGRAMMER", "STUDENT"],
   tagline: "Building digital experiences through code, creativity and technology.",
   identity: {
     user: "ARYA DHIMAS",
